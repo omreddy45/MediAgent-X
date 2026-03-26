@@ -1,0 +1,40 @@
+# Environment & Credentials
+.env
+*.env
+*.json
+!package.json
+!package-lock.json
+!test_api_out.json
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports / Generated
+reports/*.pdf
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+logs/

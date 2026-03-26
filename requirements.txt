@@ -1,0 +1,32 @@
+# MediAgent-X Dependencies
+# Core Backend
+fastapi==0.115.6
+starlette>=0.40.0,<0.42.0
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# AI / LLM
+openai==1.59.3
+anthropic==0.42.0
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-anthropic==0.3.4
+
+# Firebase
+firebase-admin==6.6.0
+
+# PDF Processing
+pdfplumber==0.11.4
+reportlab==4.2.5
+
+# HTTP Client
+httpx==0.28.1
+
+# Frontend
+streamlit==1.41.1
+
+# Utilities
+rich==13.9.4
